@@ -1,0 +1,1309 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.19">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Main functions{}</v8:content>
+		</v8:item>
+	</Title>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаОсновнаяИнформация" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Main information</v8:content>
+				</v8:item>
+			</Title>
+			<TitleFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа основная информация</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<ExtendedTooltip name="ГруппаОсновнаяИнформацияРасширеннаяПодсказка" id="8"/>
+			<ChildItems>
+				<InputField name="GroupId" id="1">
+					<DataPath>Объект.GroupId</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Group (Chat) ID</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="GroupIdКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="GroupIdРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Token" id="4">
+					<DataPath>Объект.Token</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Token API</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="TokenКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="TokenРасширеннаяПодсказка" id="6"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаОсновныеМетоды" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Methods</v8:content>
+				</v8:item>
+			</Title>
+			<TitleFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа основные методы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Width>66</Width>
+			<Height>30</Height>
+			<HorizontalStretch>false</HorizontalStretch>
+			<VerticalStretch>false</VerticalStretch>
+			<ExtendedTooltip name="ГруппаОсновныеМетодыРасширеннаяПодсказка" id="22"/>
+			<ChildItems>
+				<Pages name="ГруппаСтраницы" id="9">
+					<PagesRepresentation>TabsOnLeftHorizontal</PagesRepresentation>
+					<ExtendedTooltip name="ГруппаСтраницыРасширеннаяПодсказка" id="10"/>
+					<Events>
+						<Event name="OnCurrentPageChange">ГруппаСтраницыПриСменеСтраницы</Event>
+					</Events>
+					<ChildItems>
+						<Page name="ГруппаСтраницаSendMessage" id="11">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Send message</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа страница send message</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Width>41</Width>
+							<ExtendedTooltip name="ГруппаСтраницаSendMessageРасширеннаяПодсказка" id="12"/>
+							<ChildItems>
+								<InputField name="Message" id="13">
+									<DataPath>Message</DataPath>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Height>5</Height>
+									<MultiLine>true</MultiLine>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="MessageКонтекстноеМеню" id="14"/>
+									<ExtendedTooltip name="MessageРасширеннаяПодсказка" id="15"/>
+								</InputField>
+								<Button name="SendMessage" id="16">
+									<Type>UsualButton</Type>
+									<Representation>PictureAndText</Representation>
+									<CommandName>Form.Command.SendMessage</CommandName>
+									<BackColor>style:ToolTipBackColor</BackColor>
+									<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<Picture>
+										<xr:Ref>StdPicture.SendMessage</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<ExtendedTooltip name="SendMessageРасширеннаяПодсказка" id="17"/>
+								</Button>
+								<InputField name="Response" id="18">
+									<DataPath>Response</DataPath>
+									<Width>3</Width>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Height>5</Height>
+									<MultiLine>true</MultiLine>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ResponseКонтекстноеМеню" id="19"/>
+									<ExtendedTooltip name="ResponseРасширеннаяПодсказка" id="20"/>
+								</InputField>
+							</ChildItems>
+						</Page>
+						<Page name="ГруппаGetUpdates" id="23">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Get updates</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа get updates</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ГруппаGetUpdatesРасширеннаяПодсказка" id="24"/>
+							<ChildItems>
+								<InputField name="ResponseUpdates" id="25">
+									<DataPath>ResponseUpdates</DataPath>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<MultiLine>true</MultiLine>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ResponseUpdatesКонтекстноеМеню" id="26"/>
+									<ExtendedTooltip name="ResponseUpdatesРасширеннаяПодсказка" id="27"/>
+								</InputField>
+								<Button name="GetUpdates" id="28">
+									<Type>UsualButton</Type>
+									<Representation>PictureAndText</Representation>
+									<CommandName>Form.Command.GetUpdates</CommandName>
+									<BackColor>style:ToolTipBackColor</BackColor>
+									<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<Picture>
+										<xr:Ref>StdPicture.Refresh</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Get updates</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="GetUpdatesРасширеннаяПодсказка" id="29"/>
+								</Button>
+							</ChildItems>
+						</Page>
+						<Page name="ГруппаSendDocument" id="30">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Send document</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа send document</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ГруппаSendDocumentРасширеннаяПодсказка" id="31"/>
+							<ChildItems>
+								<Button name="ВыбратьФайл" id="37">
+									<Type>UsualButton</Type>
+									<Representation>PictureAndText</Representation>
+									<CommandName>Form.Command.ВыбратьФайл</CommandName>
+									<BackColor>style:ToolTipBackColor</BackColor>
+									<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<Picture>
+										<xr:Ref>StdPicture.OpenFile</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Select a file</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="ВыбратьФайлРасширеннаяПодсказка" id="38"/>
+								</Button>
+								<InputField name="ПутьКФайлу" id="34">
+									<DataPath>ПутьКФайлу</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Way to file</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Top</TitleLocation>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПутьКФайлуКонтекстноеМеню" id="35"/>
+									<ExtendedTooltip name="ПутьКФайлуРасширеннаяПодсказка" id="36"/>
+								</InputField>
+								<Button name="SendDocument" id="32">
+									<Type>UsualButton</Type>
+									<Representation>PictureAndText</Representation>
+									<CommandName>Form.Command.SendDocument</CommandName>
+									<BackColor>style:ToolTipBackColor</BackColor>
+									<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<Picture>
+										<xr:Ref>StdPicture.SendMessage</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<ExtendedTooltip name="SendDocumentРасширеннаяПодсказка" id="33"/>
+								</Button>
+							</ChildItems>
+						</Page>
+						<Page name="ГруппаForwardMessage" id="39">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Forward message</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа forward message</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ГруппаForwardMessageРасширеннаяПодсказка" id="40"/>
+							<ChildItems>
+								<InputField name="FromChatID" id="41">
+									<DataPath>Объект.FromChatID</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>From group (chat) ID</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="FromChatIDКонтекстноеМеню" id="42"/>
+									<ExtendedTooltip name="FromChatIDРасширеннаяПодсказка" id="43"/>
+								</InputField>
+								<InputField name="ToChatID" id="52">
+									<DataPath>Объект.ToChatID</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>To group (chat) ID</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ToChatIDКонтекстноеМеню" id="53"/>
+									<ExtendedTooltip name="ToChatIDРасширеннаяПодсказка" id="54"/>
+								</InputField>
+								<InputField name="MessageID" id="44">
+									<DataPath>Объект.MessageID</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="MessageIDКонтекстноеМеню" id="45"/>
+									<ExtendedTooltip name="MessageIDРасширеннаяПодсказка" id="46"/>
+								</InputField>
+								<InputField name="ResponseForward" id="47">
+									<DataPath>ResponseForward</DataPath>
+									<MultiLine>true</MultiLine>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ResponseForwardКонтекстноеМеню" id="48"/>
+									<ExtendedTooltip name="ResponseForwardРасширеннаяПодсказка" id="49"/>
+								</InputField>
+								<Button name="SendForwardMessage" id="50">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.SendForwardMessage</CommandName>
+									<BackColor>style:ToolTipBackColor</BackColor>
+									<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<ExtendedTooltip name="SendForwardMessageРасширеннаяПодсказка" id="51"/>
+								</Button>
+							</ChildItems>
+						</Page>
+						<Page name="ГруппаCopyMessage" id="55">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Copy message</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа forward message</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ГруппаCopyMessageРасширеннаяПодсказка" id="56"/>
+							<ChildItems>
+								<InputField name="FromChatID1" id="57">
+									<DataPath>Объект.FromChatID</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>From group (chat) ID</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="FromChatID1КонтекстноеМеню" id="58"/>
+									<ExtendedTooltip name="FromChatID1РасширеннаяПодсказка" id="59"/>
+								</InputField>
+								<InputField name="ToChatID1" id="60">
+									<DataPath>Объект.ToChatID</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>To group (chat) ID</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ToChatID1КонтекстноеМеню" id="61"/>
+									<ExtendedTooltip name="ToChatID1РасширеннаяПодсказка" id="62"/>
+								</InputField>
+								<InputField name="MessageID1" id="63">
+									<DataPath>Объект.MessageID</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="MessageID1КонтекстноеМеню" id="64"/>
+									<ExtendedTooltip name="MessageID1РасширеннаяПодсказка" id="65"/>
+								</InputField>
+								<InputField name="ResponseForward1" id="66">
+									<DataPath>ResponseForward</DataPath>
+									<MultiLine>true</MultiLine>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ResponseForward1КонтекстноеМеню" id="67"/>
+									<ExtendedTooltip name="ResponseForward1РасширеннаяПодсказка" id="68"/>
+								</InputField>
+								<Button name="CopyMessage" id="69">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.CopyMessage</CommandName>
+									<BackColor>style:ToolTipBackColor</BackColor>
+									<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<ExtendedTooltip name="CopyMessageРасширеннаяПодсказка" id="70"/>
+								</Button>
+							</ChildItems>
+						</Page>
+						<Page name="ГруппаSendPhoto" id="71">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Send photo</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа send photo</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ГруппаSendPhotoРасширеннаяПодсказка" id="72"/>
+							<ChildItems>
+								<Button name="SendPhoto" id="76">
+									<Type>UsualButton</Type>
+									<Representation>PictureAndText</Representation>
+									<CommandName>Form.Command.SendPhoto</CommandName>
+									<BackColor>style:ToolTipBackColor</BackColor>
+									<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<Picture>
+										<xr:Ref>StdPicture.SendMessage</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Send Photo</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="SendPhotoРасширеннаяПодсказка" id="77"/>
+								</Button>
+							</ChildItems>
+						</Page>
+						<Page name="ГруппаSendRecordedMessage" id="78">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Send recorded message</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа send recorded message</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ГруппаSendRecordedMessageРасширеннаяПодсказка" id="79"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаКнопки" id="87">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа кнопки</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа кнопки</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<BackColor>style:ToolTipBackColor</BackColor>
+									<ExtendedTooltip name="ГруппаКнопкиРасширеннаяПодсказка" id="88"/>
+									<ChildItems>
+										<Button name="StartRecording" id="83">
+											<Type>UsualButton</Type>
+											<Representation>PictureAndText</Representation>
+											<CommandName>Form.Command.StartRecording</CommandName>
+											<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+											<Picture>
+												<xr:Ref>StdPicture.AppearanceCircleGreen</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ExtendedTooltip name="StartRecordingРасширеннаяПодсказка" id="84"/>
+										</Button>
+										<Button name="StopRecording" id="85">
+											<Type>UsualButton</Type>
+											<Representation>PictureAndText</Representation>
+											<CommandName>Form.Command.StopRecording</CommandName>
+											<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+											<Picture>
+												<xr:Ref>StdPicture.AppearanceCircleRed</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ExtendedTooltip name="StopRecordingРасширеннаяПодсказка" id="86"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+								<InputField name="RecordingRow" id="80">
+									<DataPath>СохраненныйТекстРезультата</DataPath>
+									<MultiLine>true</MultiLine>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="RecordingRowКонтекстноеМеню" id="81"/>
+									<ExtendedTooltip name="RecordingRowРасширеннаяПодсказка" id="82"/>
+								</InputField>
+								<Button name="SendRecordedMessage" id="89">
+									<Type>UsualButton</Type>
+									<Representation>PictureAndText</Representation>
+									<CommandName>Form.Command.SendRecordedMessage</CommandName>
+									<BackColor>#FFCC99</BackColor>
+									<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<Picture>
+										<xr:Ref>StdPicture.SendMessage</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Send text message</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="SendRecordedMessageРасширеннаяПодсказка" id="90"/>
+								</Button>
+								<Button name="SendRecorededVoiceMessage" id="91">
+									<Type>UsualButton</Type>
+									<Representation>PictureAndText</Representation>
+									<DefaultButton>true</DefaultButton>
+									<CommandName>Form.Command.SendRecorededVoiceMessage</CommandName>
+									<BackColor>#FFCC99</BackColor>
+									<Picture>
+										<xr:Ref>StdPicture.SendMessage</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Send voice message</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="SendRecorededVoiceMessageРасширеннаяПодсказка" id="92"/>
+								</Button>
+							</ChildItems>
+						</Page>
+						<Page name="ГруппаSendLocation" id="93">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Send location</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа send location</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ГруппаSendLocationРасширеннаяПодсказка" id="94"/>
+							<ChildItems>
+								<Button name="УзнатьIPАдрес" id="95">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.УзнатьIPАдрес</CommandName>
+									<ExtendedTooltip name="УзнатьIPАдресРасширеннаяПодсказка" id="96"/>
+								</Button>
+								<InputField name="IPAdress" id="97">
+									<DataPath>IPAdress</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="IPAdressКонтекстноеМеню" id="98"/>
+									<ExtendedTooltip name="IPAdressРасширеннаяПодсказка" id="99"/>
+								</InputField>
+								<Button name="SendLocation" id="100">
+									<Type>UsualButton</Type>
+									<Representation>PictureAndText</Representation>
+									<CommandName>Form.Command.SendLocation</CommandName>
+									<BackColor>style:ToolTipBackColor</BackColor>
+									<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<Picture>
+										<xr:Ref>StdPicture.SendMessage</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<ExtendedTooltip name="SendLocationРасширеннаяПодсказка" id="101"/>
+								</Button>
+							</ChildItems>
+						</Page>
+						<Page name="ГруппаSendPoll" id="102">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Send poll</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа send poll</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ГруппаSendPollРасширеннаяПодсказка" id="103"/>
+							<ChildItems>
+								<InputField name="QuestionText" id="104">
+									<DataPath>QuestionText</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Текст вопроса</v8:content>
+										</v8:item>
+									</Title>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Height>1</Height>
+									<AutoMaxHeight>false</AutoMaxHeight>
+									<MultiLine>false</MultiLine>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="QuestionTextКонтекстноеМеню" id="105"/>
+									<ExtendedTooltip name="QuestionTextРасширеннаяПодсказка" id="106"/>
+								</InputField>
+								<InputField name="ВариантыОтвета" id="120">
+									<DataPath>ВариантыОтвета</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<MultiLine>true</MultiLine>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ВариантыОтветаКонтекстноеМеню" id="121"/>
+									<ExtendedTooltip name="ВариантыОтветаРасширеннаяПодсказка" id="122"/>
+								</InputField>
+								<CheckBoxField name="МножественныеОтветы" id="107">
+									<DataPath>МножественныеОтветы</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="МножественныеОтветыКонтекстноеМеню" id="108"/>
+									<ExtendedTooltip name="МножественныеОтветыРасширеннаяПодсказка" id="109"/>
+								</CheckBoxField>
+								<UsualGroup name="ГруппаИнструментыОпрос" id="112">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа инструменты опрос</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа инструменты опрос</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>AlwaysHorizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаИнструментыОпросРасширеннаяПодсказка" id="113"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаSend" id="116">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа send</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа send</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаSendРасширеннаяПодсказка" id="117"/>
+											<ChildItems>
+												<Button name="SendPoll" id="110">
+													<Type>UsualButton</Type>
+													<Representation>PictureAndText</Representation>
+													<CommandName>Form.Command.SendPoll</CommandName>
+													<BackColor>style:ToolTipBackColor</BackColor>
+													<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+													<Picture>
+														<xr:Ref>StdPicture.Message</xr:Ref>
+														<xr:LoadTransparent>true</xr:LoadTransparent>
+													</Picture>
+													<ExtendedTooltip name="SendPollРасширеннаяПодсказка" id="111"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаAdd" id="125">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа add</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа add</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаAddРасширеннаяПодсказка" id="126"/>
+											<ChildItems>
+												<Button name="ДобавитьВариант" id="123">
+													<Type>UsualButton</Type>
+													<Representation>Picture</Representation>
+													<CommandName>Form.Command.ДобавитьВариант</CommandName>
+													<BackColor>style:ToolTipBackColor</BackColor>
+													<Picture>
+														<xr:Ref>StdPicture.SpreadsheetReadOnly</xr:Ref>
+														<xr:LoadTransparent>true</xr:LoadTransparent>
+													</Picture>
+													<ExtendedTooltip name="ДобавитьВариантРасширеннаяПодсказка" id="124"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаDelete" id="118">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа delete</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа delete</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаDeleteРасширеннаяПодсказка" id="119"/>
+											<ChildItems>
+												<Button name="УдалитьВариант" id="114">
+													<Type>UsualButton</Type>
+													<Representation>Picture</Representation>
+													<CommandName>Form.Command.УдалитьВариант</CommandName>
+													<BackColor>style:ToolTipBackColor</BackColor>
+													<Picture>
+														<xr:Ref>StdPicture.Delete</xr:Ref>
+														<xr:LoadTransparent>true</xr:LoadTransparent>
+													</Picture>
+													<ExtendedTooltip name="УдалитьВариантРасширеннаяПодсказка" id="115"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<InputField name="ResponseForward2" id="127">
+									<DataPath>ResponseForward</DataPath>
+									<MultiLine>true</MultiLine>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ResponseForward2КонтекстноеМеню" id="128"/>
+									<ExtendedTooltip name="ResponseForward2РасширеннаяПодсказка" id="129"/>
+								</InputField>
+							</ChildItems>
+						</Page>
+						<Page name="ГруппаSendContact" id="130">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Send contact</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа send contact</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>HorizontalIfPossible</Group>
+							<ExtendedTooltip name="ГруппаSendContactРасширеннаяПодсказка" id="131"/>
+							<ChildItems>
+								<InputField name="ContactNumber" id="134">
+									<DataPath>ContactNumber</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ContactNumberКонтекстноеМеню" id="135"/>
+									<ExtendedTooltip name="ContactNumberРасширеннаяПодсказка" id="136"/>
+								</InputField>
+								<InputField name="FirstName" id="137">
+									<DataPath>FirstName</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="FirstNameКонтекстноеМеню" id="138"/>
+									<ExtendedTooltip name="FirstNameРасширеннаяПодсказка" id="139"/>
+								</InputField>
+								<Button name="SendContact" id="132">
+									<Type>UsualButton</Type>
+									<Representation>PictureAndText</Representation>
+									<CommandName>Form.Command.SendContact</CommandName>
+									<BackColor>style:ToolTipBackColor</BackColor>
+									<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<Picture>
+										<xr:Ref>StdPicture.Message</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Send contact</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="SendContactРасширеннаяПодсказка" id="133"/>
+								</Button>
+								<InputField name="Response1" id="140">
+									<DataPath>Response</DataPath>
+									<MultiLine>true</MultiLine>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="Response1КонтекстноеМеню" id="141"/>
+									<ExtendedTooltip name="Response1РасширеннаяПодсказка" id="142"/>
+								</InputField>
+							</ChildItems>
+						</Page>
+						<Page name="ГруппаGetFile" id="143">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Get file</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа get file</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ГруппаGetFileРасширеннаяПодсказка" id="144"/>
+							<ChildItems>
+								<InputField name="ПутьКФайлу1" id="145">
+									<DataPath>ПутьКФайлу</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Поместить файл в</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПутьКФайлу1КонтекстноеМеню" id="146"/>
+									<ExtendedTooltip name="ПутьКФайлу1РасширеннаяПодсказка" id="147"/>
+								</InputField>
+								<Button name="ВыбратьДиректориюФайла" id="148">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ВыбратьДиректориюФайла</CommandName>
+									<BackColor>style:ToolTipBackColor</BackColor>
+									<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<ExtendedTooltip name="ВыбратьДиректориюФайлаРасширеннаяПодсказка" id="149"/>
+								</Button>
+								<Button name="СкачатьПоследнийФайл" id="150">
+									<Type>UsualButton</Type>
+									<Representation>PictureAndText</Representation>
+									<CommandName>Form.Command.СкачатьПоследнийФайл</CommandName>
+									<BackColor>style:ToolTipBackColor</BackColor>
+									<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<Picture>
+										<xr:Ref>StdPicture.Next</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<ExtendedTooltip name="СкачатьПоследнийФайлРасширеннаяПодсказка" id="151"/>
+								</Button>
+							</ChildItems>
+						</Page>
+					</ChildItems>
+				</Pages>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.адм_ТелеграмВзаимодействие</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="Message" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Message</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Response" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Response</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ResponseUpdates" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Response updates</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПутьКФайлу" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Путь к файлу</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>256</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ResponseForward" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Response forward</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СохраненныйТекстРезультата" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохраненный текст результата</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="КлючЗаписи" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ключ записи</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПолныйТекстРезультата" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Полный текст результата</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="IPAdress" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>IPAdress</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>50</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="QuestionText" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Question text</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="МножественныеОтветы" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Множественные ответы</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВариантыОтвета" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Варианты ответа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ContactNumber" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Contact number</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>50</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="FirstName" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>First name</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>120</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="SendMessage" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Send message</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Send message</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>SendMessage</Action>
+		</Command>
+		<Command name="GetUpdates" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Get updates</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Get updates</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>GetUpdates</Action>
+		</Command>
+		<Command name="SendDocument" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Send document</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Send document</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>SendDocument</Action>
+		</Command>
+		<Command name="ВыбратьФайл" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выбрать файл</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выбрать файл</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыбратьФайл</Action>
+		</Command>
+		<Command name="SendForwardMessage" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Send forward message</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Send forward message</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>SendForwardMessage</Action>
+		</Command>
+		<Command name="CopyMessage" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Copy message</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Copy message</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>CopyMessage</Action>
+		</Command>
+		<Command name="SendPhoto" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Send photo</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Send photo</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>SendPhoto</Action>
+		</Command>
+		<Command name="StartRecording" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Start recording</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Start recording</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>StartRecording</Action>
+		</Command>
+		<Command name="StopRecording" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Stop recording</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Stop recording</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>StopRecording</Action>
+		</Command>
+		<Command name="SendRecordedMessage" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Send recorded message</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Send recorded message</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>SendRecordedMessage</Action>
+		</Command>
+		<Command name="SendRecorededVoiceMessage" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Send recoreded voice message</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Send recoreded voice message</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>SendRecorededVoiceMessage</Action>
+		</Command>
+		<Command name="SendLocation" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Send location</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Send location</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>SendLocation</Action>
+		</Command>
+		<Command name="УзнатьIPАдрес" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Узнать IPАдрес</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Узнать IPАдрес</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>УзнатьIPАдрес</Action>
+		</Command>
+		<Command name="SendPoll" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Send poll</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Send poll</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>SendPoll</Action>
+		</Command>
+		<Command name="УдалитьВариант" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить последний вариант ответа</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить вариант</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>УдалитьВариант</Action>
+		</Command>
+		<Command name="ДобавитьВариант" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить вариант</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить вариант</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ДобавитьВариант</Action>
+		</Command>
+		<Command name="SendContact" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Send contact</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Send contact</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>SendContact</Action>
+		</Command>
+		<Command name="ВыбратьДиректориюФайла" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выбрать директорию файла</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выбрать директорию файла</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыбратьДиректориюФайла</Action>
+		</Command>
+		<Command name="СкачатьПоследнийФайл" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Скачать последний файл</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Скачать последний файл</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СкачатьПоследнийФайл</Action>
+		</Command>
+	</Commands>
+</Form>

@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<CommandInterface xmlns="http://v8.1c.ru/8.3/xcf/extrnprops" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.19">
+	<CommandsVisibility>
+		<Command name="Catalog.тгНастройкиСоединения.StandardCommand.OpenList">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="Catalog.тгНастройкиСоединения.StandardCommand.Create">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="0:f64a5460-461d-4922-8baa-c6d686eca376">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
+	</CommandsVisibility>
+	<CommandsPlacement>
+		<Command name="Catalog.тгНастройкиСоединения.StandardCommand.OpenList">
+			<CommandGroup>b60e22b8-05ad-467b-97c2-e99141ccae63</CommandGroup>
+			<Placement>Manual</Placement>
+		</Command>
+		<Command name="Catalog.тгНастройкиСоединения.StandardCommand.Create">
+			<CommandGroup>ActionsPanelCreate</CommandGroup>
+			<Placement>Manual</Placement>
+		</Command>
+		<Command name="0:f64a5460-461d-4922-8baa-c6d686eca376">
+			<CommandGroup>ActionsPanelTools</CommandGroup>
+			<Placement>Manual</Placement>
+		</Command>
+	</CommandsPlacement>
+	<CommandsOrder>
+		<Command name="Catalog.тгНастройкиСоединения.StandardCommand.OpenList">
+			<CommandGroup>b60e22b8-05ad-467b-97c2-e99141ccae63</CommandGroup>
+		</Command>
+	</CommandsOrder>
+	<GroupsOrder>
+		<Group>NavigationPanelImportant</Group>
+		<Group>b60e22b8-05ad-467b-97c2-e99141ccae63</Group>
+	</GroupsOrder>
+</CommandInterface>

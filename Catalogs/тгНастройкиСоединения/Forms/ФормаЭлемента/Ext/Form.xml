@@ -1,0 +1,211 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.19">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Настройка соединения с телеграмм</v8:content>
+		</v8:item>
+	</Title>
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаТестовоеСообщение" id="46">
+				<Type>CommandBarButton</Type>
+				<Representation>PictureAndText</Representation>
+				<CommandName>Form.Command.ТестовоеСообщение</CommandName>
+				<BackColor>style:ToolTipBackColor</BackColor>
+				<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+				<Picture>
+					<xr:Ref>CommonPicture.telegram_logo</xr:Ref>
+					<xr:LoadTransparent>true</xr:LoadTransparent>
+				</Picture>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Test message</v8:content>
+					</v8:item>
+				</Title>
+				<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+				<ExtendedTooltip name="ФормаТестовоеСообщениеРасширеннаяПодсказка" id="47"/>
+			</Button>
+			<Button name="ФормаНастроитьРасписание" id="31">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.НастроитьРасписание</CommandName>
+				<ExtendedTooltip name="ФормаНастроитьРасписаниеРасширеннаяПодсказка" id="32"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
+		<Event name="OnWriteAtServer">ПриЗаписиНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<CheckBoxField name="ОсновноеПодключение" id="48">
+			<DataPath>Объект.ОсновноеПодключение</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Первичное подключение</v8:content>
+				</v8:item>
+			</Title>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ОсновноеПодключениеКонтекстноеМеню" id="49"/>
+			<ExtendedTooltip name="ОсновноеПодключениеРасширеннаяПодсказка" id="50"/>
+			<Events>
+				<Event name="OnChange">ОсновноеПодключениеПриИзменении</Event>
+			</Events>
+		</CheckBoxField>
+		<InputField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<InputHint>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Любое название подключения</v8:content>
+				</v8:item>
+			</InputHint>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<Pages name="Группа1" id="39">
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="40"/>
+			<ChildItems>
+				<Page name="СтраницаПараметрыПодключения" id="41">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Параметры подключения</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница параметры подключения</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтраницаПараметрыПодключенияРасширеннаяПодсказка" id="42"/>
+					<ChildItems>
+						<InputField name="Хост" id="54">
+							<DataPath>Объект.Хост</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ХостКонтекстноеМеню" id="55"/>
+							<ExtendedTooltip name="ХостРасширеннаяПодсказка" id="56"/>
+						</InputField>
+						<InputField name="Аккаунт" id="7">
+							<DataPath>Объект.GroupId</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>ID / Group ID</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<InputHint>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>-0000000000000</v8:content>
+								</v8:item>
+							</InputHint>
+							<ContextMenu name="АккаунтКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="АккаунтРасширеннаяПодсказка" id="9"/>
+						</InputField>
+						<InputField name="Токен" id="43">
+							<DataPath>Объект.Токен</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Token </v8:content>
+								</v8:item>
+							</Title>
+							<InputHint>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>5908373804:AAFwMUYbbAjwttvwUkhMwaySZGgoNAoNMoM</v8:content>
+								</v8:item>
+							</InputHint>
+							<ContextMenu name="ТокенКонтекстноеМеню" id="44"/>
+							<ExtendedTooltip name="ТокенРасширеннаяПодсказка" id="45"/>
+						</InputField>
+						<CheckBoxField name="SSL" id="51">
+							<DataPath>Объект.SSL</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="SSLКонтекстноеМеню" id="52"/>
+							<ExtendedTooltip name="SSLРасширеннаяПодсказка" id="53"/>
+						</CheckBoxField>
+						<InputField name="Комментарий" id="57">
+							<DataPath>Объект.Комментарий</DataPath>
+							<Width>4</Width>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<Height>6</Height>
+							<AutoMaxHeight>false</AutoMaxHeight>
+							<MultiLine>true</MultiLine>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="КомментарийКонтекстноеМеню" id="58"/>
+							<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="59"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.тгНастройкиСоединения</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="НастроитьРасписание" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настроить расписание</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настроить расписание</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НастроитьРасписание</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="СопоставитьКлиентов" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сопоставить клиентов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Будет произведен обход всех клиентов в планфикс, по их ИД будет искаться сопосталвение в 1С, если не найдено, то будет получен ИД в планфиксе и по нему произведен поиск контрагента по коду. Если будет найден, то будет добавлена связь по ID</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СопоставитьКлиентов</Action>
+		</Command>
+		<Command name="ТестовоеСообщение" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тестовое сообщение</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тестовое сообщение</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ТестовоеСообщение</Action>
+		</Command>
+	</Commands>
+</Form>

@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.19">
+	<ConfigVersions>
+		<Metadata name="Catalog.Пользователи" id="2ee70cfa-92af-401a-a236-693665fefcaa" configVersion="b9b09c88bc27ec4c22fdb6e582e9678639208d97"/>
+		<Metadata name="Catalog.тгНастройкиСоединения" id="e46b99ff-5d25-4f2a-90e3-7bb8dcfc07ba" configVersion="0c8f39dd412d4bd29f36244fbbf441808ba64886">
+			<Metadata name="Catalog.тгНастройкиСоединения.Attribute.Токен" id="0503975b-c62f-4051-b24d-3743fac57da0"/>
+			<Metadata name="Catalog.тгНастройкиСоединения.Attribute.Хост" id="5124965d-bdc8-4220-aa9d-bae50e0e0b55"/>
+			<Metadata name="Catalog.тгНастройкиСоединения.Attribute.ОсновноеПодключение" id="a5684900-0da6-4d97-a8d6-e68ad3191f10"/>
+			<Metadata name="Catalog.тгНастройкиСоединения.Attribute.SSL" id="aab68f15-da87-4ac7-96fc-fb05d8eca59e"/>
+			<Metadata name="Catalog.тгНастройкиСоединения.Attribute.GroupId" id="acc83ac6-3ee2-4c52-bd3e-b5391bad99d8"/>
+			<Metadata name="Catalog.тгНастройкиСоединения.Attribute.ИдентификаторРегламентогоЗадания" id="c43ab4f5-6cdb-4bcd-b9e8-463450fb5d7e"/>
+			<Metadata name="Catalog.тгНастройкиСоединения.Attribute.Комментарий" id="f4085548-917b-40dd-85d9-e538ca8f9eba"/>
+		</Metadata>
+		<Metadata name="Catalog.тгНастройкиСоединения.Form.ФормаСписка" id="5b48cb30-c8d8-45de-aa53-a730aaf21aa1" configVersion="449c1dcef1d908ad97708bf96ab3dd6b80aefe0f"/>
+		<Metadata name="Catalog.тгНастройкиСоединения.Form.ФормаСписка.Form" id="5b48cb30-c8d8-45de-aa53-a730aaf21aa1.0" configVersion="22540bcb259e7325d372408fe6a7325c9fc53a67"/>
+		<Metadata name="Catalog.тгНастройкиСоединения.Form.ФормаЭлемента" id="968f7352-39e7-487f-8877-63deda027424" configVersion="19961ce32a1152427f69318b8af40639286f4bce"/>
+		<Metadata name="Catalog.тгНастройкиСоединения.Form.ФормаЭлемента.Form" id="968f7352-39e7-487f-8877-63deda027424.0" configVersion="92458e9e3c48dbf4e778db1603d1ddc05908170f"/>
+		<Metadata name="Catalog.тгНастройкиСоединения.Help" id="e46b99ff-5d25-4f2a-90e3-7bb8dcfc07ba.1" configVersion="cef4ebbd0cc4a98bc5d6e6acb25fc73bab201196"/>
+		<Metadata name="Catalog.тгНастройкиСоединения.ManagerModule" id="e46b99ff-5d25-4f2a-90e3-7bb8dcfc07ba.3" configVersion="1dca51e424d094fede1966e91659dcb578c3379a"/>
+		<Metadata name="Catalog.тгНастройкиСоединения.ObjectModule" id="e46b99ff-5d25-4f2a-90e3-7bb8dcfc07ba.0" configVersion="0b8aa96aeb7079c72cc991de73e55456fc729f62"/>
+		<Metadata name="CommonModule.ДополнительныеОтчетыИОбработки" id="172b411d-356f-4c69-802d-c8f1728e9a14" configVersion="bcd05f898e12fa0ee321fdbaa3866144679f5ed1"/>
+		<Metadata name="CommonModule.ДополнительныеОтчетыИОбработки.Module" id="172b411d-356f-4c69-802d-c8f1728e9a14.0" configVersion="2371ec08014621ad15f6e3fbca717435949ee440"/>
+		<Metadata name="CommonModule.адмОбщегоНазначенияHTTPКоннектор" id="38a0790a-8448-4671-9607-50f05f0a538d" configVersion="59b09abdcdfb0960c52eaffbddf10fdf756dfb0d"/>
+		<Metadata name="CommonModule.адмОбщегоНазначенияHTTPКоннектор.Module" id="38a0790a-8448-4671-9607-50f05f0a538d.0" configVersion="d7f3c2fd53e5fd962530c9048d37648ec4ee4bf4"/>
+		<Metadata name="CommonModule.адмОбщегоНазначенияТелеграм" id="852e807c-7b9f-4260-aa7c-2f2381e4fd1e" configVersion="6fd0f43087a5e848b2b2c7cd2820611f407fd7ac"/>
+		<Metadata name="CommonModule.адмОбщегоНазначенияТелеграм.Module" id="852e807c-7b9f-4260-aa7c-2f2381e4fd1e.0" configVersion="91795d991f944b7249fa62261f8109ff7b411bdf"/>
+		<Metadata name="CommonPicture.telegram_logo" id="f1678199-646d-4653-8fff-e4cea8051b55" configVersion="736706c13b07de05bf6fb28df4e0a209fe1ab8cf"/>
+		<Metadata name="CommonPicture.telegram_logo.Picture" id="f1678199-646d-4653-8fff-e4cea8051b55.0" configVersion="ab0f8d96b58e58539e9fed587ceeecf678c83d25"/>
+		<Metadata name="Configuration.адмТелеграмКоннектор" id="aba01786-3a85-4f5a-835c-52dbe15534d6" configVersion="9454e1c062d54cd881ab264060c5fd37dfc7af56"/>
+		<Metadata name="Configuration.адмТелеграмКоннектор.MainSectionCommandInterface" id="bbf24e31-45a3-4e29-b3a1-bac229cf5c86.9" configVersion="7ab068ca0ed9a0c5900cf52d6ff515bf1d92a094"/>
+		<Metadata name="DataProcessor.адм_ТелеграмВзаимодействие" id="c83886b5-eb72-4284-8684-ecc42c3ee157" configVersion="c98359053916b5ca0955328d5156e2ca3b85a529">
+			<Metadata name="DataProcessor.адм_ТелеграмВзаимодействие.Attribute.MessageID" id="05732cef-353f-4c76-8adc-32ded4c92180"/>
+			<Metadata name="DataProcessor.адм_ТелеграмВзаимодействие.Attribute.FromChatID" id="10312053-dd4c-4eaa-b79e-bfde8d19adc5"/>
+			<Metadata name="DataProcessor.адм_ТелеграмВзаимодействие.Attribute.Token" id="306d26f2-37a5-42eb-bb6b-5ffe224ee4ad"/>
+			<Metadata name="DataProcessor.адм_ТелеграмВзаимодействие.Attribute.GroupId" id="467faaa6-7a1a-4065-afd3-cb8cbe97c857"/>
+			<Metadata name="DataProcessor.адм_ТелеграмВзаимодействие.Attribute.ToChatID" id="da85cff7-bb01-4fc3-a5c9-82e90f819aec"/>
+		</Metadata>
+		<Metadata name="DataProcessor.адм_ТелеграмВзаимодействие.Form.Форма" id="7be7157a-1e55-4346-8310-5fe4fffd5ea4" configVersion="b950a7cac3ec86263c2db72dcecf5283d2151509"/>
+		<Metadata name="DataProcessor.адм_ТелеграмВзаимодействие.Form.Форма.Form" id="7be7157a-1e55-4346-8310-5fe4fffd5ea4.0" configVersion="67968866a78d7db62482e0c900a75ff6229357a5"/>
+		<Metadata name="Language.Русский" id="69839647-7d55-4b73-8598-63dc1febac6b" configVersion="21765b11a392227b2280dd70de45f06ff44e0de9"/>
+		<Metadata name="SessionParameter.ТекущийПользователь" id="ccb51f29-c5e8-4b30-8b44-4c9dd3be890c" configVersion="1bf239d52f2a5b1e2274a54f6ed3c14c0170257c"/>
+		<Metadata name="Subsystem.адмТелеграмРассылка" id="4821e7c9-64ea-437b-89f6-63bb29cf07b6" configVersion="73aacf53d010650dc336272e4ed97b81d263647c"/>
+		<Metadata name="Subsystem.адмТелеграмРассылка.CommandInterface" id="4821e7c9-64ea-437b-89f6-63bb29cf07b6.1" configVersion="37a12cf113a9e85ccf095b4a9c8270ae5b23635e"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
